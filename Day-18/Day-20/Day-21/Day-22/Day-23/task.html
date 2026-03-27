@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="styleesheet" href=""
+    <title>Document</title>
+    <style>
+        .main{
+            position: relative;
+        width: 100%;
+        height: 50vh;
+    }
+
+    .main img{
+        position: absolute;
+        background-position: center;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+i{
+    position: absolute;
+    color: blueviolet;
+    cursor: pointer;
+    border-radius: 50%;
+    background-color: greenyellow;
+    padding: 15px;
+    
+}
+jleft{
+    top:180px;
+    left: 20px;
+
+    
+} 
+kright{
+    top: 180px;
+    left: 20px;
+}
+
+i:hover{
+    background-color: rgb(red, green, blue);
+}
+.pointer div{
+    background-color: blue;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    padding: 4px;
+
+}
+
+.pointer{
+    position: absolute;
+    display: flex;
+    gap: 10px;
+    
+    bottom: 30px;
+    left: 50px;
+    transform: translate(-50%);
+    
+}
+    
+    
+
+
+
+    </style>
+</head>
+<body>
+    <div class="main">
+            <div></div>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/040/890/255/small/ai-generated-empty-wooden-table-on-the-natural-background-for-product-display-free-photo.jpg" alt="">
+        <i id="right" class="fa-solid fa-arrow-right"></i> 
+        <i id="left" class="fa-solid fa-arrow-left"></i>
+        <div class="pointer">
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+
+        </div>
+    </div>
+</body>
+</html>

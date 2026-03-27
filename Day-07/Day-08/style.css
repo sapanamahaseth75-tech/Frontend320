@@ -1,0 +1,41 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+/* selector (name){
+property: value
+} */
+
+.container{
+    padding: 20px;
+}
+
+#header{
+    /*text-decoration: overline underline; */
+    text-align: center;
+    /* text-decoration-style: wavy;
+    text-decoratuon-color:green: */
+    text-decoration: underline wavy green;
+}
+
+#header:hover{
+    background-color: black;
+    color: white;
+    text-decoration: none;
+}
+
+.dummy{
+    text-align: justify;
+    text-transform: lowercase;
+}
+
+.btn.hover{
+    background-color: yellow;
+     /* border: 1px;
+    border-style: solid;
+    border-color: blue; */
+    border: 1px solid blue;
+    padding: 10px;
+    border-radius: 10px;
+}

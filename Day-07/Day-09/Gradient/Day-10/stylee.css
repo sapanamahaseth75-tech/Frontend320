@@ -1,0 +1,18 @@
+.box{
+    height: 200px;
+    width: 200px;
+    background-color: blue;
+
+    overflow: hidden;
+    border: 3px;
+    border-style: solid;
+    border-color: blueviolet;
+    text-align: justify;
+    padding: 50px;
+    margin: 50px 20px 30px;
+    /* <--clockwise--> */
+    /* border-botton-right-radius:radius: 20px; */
+
+
+
+}

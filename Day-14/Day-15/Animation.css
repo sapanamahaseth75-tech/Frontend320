@@ -1,0 +1,97 @@
+.box{
+    height: 300px;
+    width: 300px;
+    background-color: chocolate;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px;
+    font-size: 2rem;
+}
+.fade{
+    animation: fade 3s linear infinite;
+}
+@keyframes fade{
+    0%,100%{
+        opacity: 0;
+
+    }
+    50%{
+        opacity: 1;
+    }
+    /* 100%{
+    opacity: 0;
+} */
+}
+
+.slide{
+    animation: slideRight 3s ease-in-out infinite alternate;
+}
+@keyframes slideRight{
+    0%{
+        transform: translateX(0);
+    }
+    25%{
+        background-color: blueviolet;
+    }
+    50%{
+        background-color: yellowgreen;
+    }
+    75%{
+        background-color: green;
+    }
+    100%{
+        transform: translateX(500px);
+    }
+}
+.bounce{
+    animation: bounce 3s linear infinite;
+}
+@keyframes bounce{
+    0%,100%{
+        transform: translateY(0);
+
+    }
+    50%{
+        transform: translateY(-60px);
+    }
+}
+
+.rotate{
+    animation: rotate360 3s ease infinite;
+}
+@keyframes zoominout{
+    0%,100%{
+        transform: scale(0.4);
+    }
+    50%{
+        transform: scale(1.5);
+    }
+}
+.flip{
+    animation: flip 3s linear infinite;
+
+}
+@keyframes flip{
+    0%{
+        transform: rotateX(0);
+
+    }
+    100%{
+        transform: rotateY(360deg);
+    }
+}
+
+.skew{
+    animation: skewBox 3s ease-in infinite alternate;
+
+}
+@keyframes skewBox{
+     
+0%{
+    transform:skew(0,0)
+}
+100%{
+    transform: skew(25deg,45deg);
+}
+}

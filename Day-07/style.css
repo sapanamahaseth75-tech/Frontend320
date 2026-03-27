@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* selector{
+css property : value
+} */
+
+.container{
+    padding: 50px;
+
+}
+#header{
+    /* text-align: center: */
+    text-align: center;
+    /* text-decoration:overline;
+    text-decoration-style; solid ;
+    text-decoration-color; red; */
+    
+    text-decoration: underline solid green;
+}
+
+#header:hover{
+    background-color: black;
+    color: blanchedalmond;
+    text-decoration: none;
+}
+
+.text{
+    text-align: justify;
+    text-transform: lowercase;
+}
+
+#btn:hover{
+    background-color: yellow;
+    border: 10;
+    border-style: solid;
+    padding: 5px;
+    border-radius: 8px;
+    border: 1px solid blue
+}

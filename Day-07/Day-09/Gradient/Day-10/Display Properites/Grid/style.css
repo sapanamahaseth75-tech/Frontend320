@@ -1,0 +1,29 @@
+.container{
+    display: grid;
+    grid-template-columns: repeat(5, 1tr);
+}
+.box{
+    background-color: blueviolet;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.box1{
+   /* grid-column-start: 1;
+    grid-column-end: 6;
+    grid-column-start: 1;
+    grid-column-end: 2; */
+
+   /* grid-area: row-start/column-start/row-end/column-end; */
+   grid-area: 1/1/2/6;
+}
+
+.box2{
+    grid-area: 2/1/4/3;
+}
+.box3{
+    grid-area: 2/3/3/5;
+}

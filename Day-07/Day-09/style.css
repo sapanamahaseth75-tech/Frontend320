@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.cointeiner{
+   height: 80vh; 
+   width: 80vw;
+   background-color: greenyellow;
+   background-image: url("https://tse4.mm.bing.net/th/id/OIP.F787S02J8v7JJGkviaCDNAHaEE?rs=1&pid=ImgDetMain&o=7&rm=3");
+   background-repeat: no-repeat;
+   background-size: cover;
+   background-position: right;
+}
+
+.parent{
+    font-size: 200px;
+    height: 50%;
+    width: 80%;
+    background-color: aqua;
+
+}
+
+.child{
+    color: rebeccapurple;
+}

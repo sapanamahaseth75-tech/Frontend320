@@ -1,0 +1,30 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    display: flex;
+    justify-content: center;
+    background-color: aqua;
+}
+.box{
+    height: 400px;
+    width: 800px;
+    margin: 10px;
+    background-color: blue;
+}
+
+.linear{
+    background: linear-gradient(30deg,green,orange,yellow);
+    background: repeating-linear-gradient(35deg ,green 10px,orange 15px ,yellow 30px, blue 35px);
+}
+
+.radial{
+    background: radial-gradient( circle,green,orange,yellow);
+    background: repeating-linear-gradient(circle,green 10px,orange 15px,yellow 30px,blue 35px);
+}
+.conic{
+    background: conic-gradient(from 45deg,green,orange, yellow);
+    background: repeating-conic-gradient(from 25deg,green orange 35deg,yellow45px,blue 60deg);
+}
+

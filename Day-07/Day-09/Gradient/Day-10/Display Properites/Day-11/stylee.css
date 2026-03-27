@@ -1,0 +1,46 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.box{
+    height: 100px;
+    width: 400px;
+    margin: 50px;
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 300px;
+}
+
+.static{
+    background-color: orangered;
+      position: static; 
+    left: 200px;
+    top: 200px;
+}
+
+.relative{
+    background-color: yellow;
+    position: relative; 
+    left: 200px;
+    top: 200px;
+}
+
+.absolute{
+    background-color: blueviolet;
+    position: absolute; 
+   left: 200px;
+   top: 200px;
+}
+
+.sticky{
+     static , fixed 
+     background-color: green;
+     position: sticky;
+     top: 0px;
+     right: 1oopx;
+     left: 200px;
+}
+    
